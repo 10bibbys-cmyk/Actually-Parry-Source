@@ -1,8 +1,6 @@
 name: Build Actually Parry (Fabric 1.20.1)
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
